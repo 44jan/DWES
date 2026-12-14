@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320">
+<rect width="500" height="320" fill="#f5f3ee"/>
+<rect x="30" y="30" width="200" height="240" fill="none" stroke="#333" stroke-width="2"/>
+<text x="130" y="55" font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#333">Almacen (memoria)</text>
+<circle cx="80" cy="120" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="130" cy="120" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="180" cy="120" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="105" cy="190" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="155" cy="190" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<rect x="290" y="30" width="180" height="140" fill="none" stroke="#333" stroke-width="2"/>
+<text x="380" y="55" font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#333">Molino (calculo)</text>
+<circle cx="340" cy="115" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="410" cy="115" r="30" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="8 4"/>
+<line x1="230" y1="120" x2="290" y2="100" stroke="#333" stroke-width="2"/>
+<line x1="290" y1="140" x2="230" y2="160" stroke="#333" stroke-width="2"/>
+<rect x="290" y="200" width="60" height="70" fill="#ddd" stroke="#333"/>
+<rect x="360" y="200" width="60" height="70" fill="#ddd" stroke="#333"/>
+<rect x="430" y="200" width="40" height="70" fill="#ddd" stroke="#333"/>
+<circle cx="305" cy="220" r="4" fill="#333"/>
+<circle cx="335" cy="240" r="4" fill="#333"/>
+<circle cx="375" cy="220" r="4" fill="#333"/>
+<circle cx="405" cy="250" r="4" fill="#333"/>
+<circle cx="445" cy="230" r="4" fill="#333"/>
+<text x="380" y="295" font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#333">Tarjetas perforadas</text>
+<line x1="320" y1="200" x2="350" y2="170" stroke="#333" stroke-width="2"/>
+<text x="250" y="315" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#555">Esquema simplificado de la Maquina Analitica de Babbage</text>
+</svg>

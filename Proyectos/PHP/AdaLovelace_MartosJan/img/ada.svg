@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<rect width="300" height="400" fill="#e8e4dc"/>
+<path d="M60 400 L90 190 Q150 160 210 190 L240 400 Z" fill="#f5f3ee" stroke="#999" stroke-width="2"/>
+<path d="M90 190 Q70 260 55 400 L20 400 Q40 270 90 190 Z" fill="#a52a2a"/>
+<path d="M210 190 Q230 260 245 400 L280 400 Q260 270 210 190 Z" fill="#a52a2a"/>
+<ellipse cx="150" cy="105" rx="42" ry="52" fill="#f0d5b8" stroke="#999" stroke-width="2"/>
+<path d="M108 100 Q110 45 150 45 Q190 45 192 100 Q180 70 150 68 Q120 70 108 100 Z" fill="#3b2a20"/>
+<rect x="135" y="150" width="30" height="40" fill="#f0d5b8"/>
+<circle cx="135" cy="105" r="3" fill="#333"/>
+<circle cx="165" cy="105" r="3" fill="#333"/>
+<path d="M140 130 Q150 136 160 130" stroke="#7a3b3b" stroke-width="2" fill="none"/>
+<text x="150" y="385" font-family="Georgia,serif" font-size="16" text-anchor="middle" fill="#333">Ada Lovelace (1815-1852)</text>
+</svg>
